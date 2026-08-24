@@ -1,2 +1,2 @@
 Campus Connect 
-[Online Attendand System]
+[Online Attendance System]
